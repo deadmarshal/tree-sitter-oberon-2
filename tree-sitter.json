@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "oberon2",
+      "camelcase": "Oberon2",
+      "title": "Oberon-2",
+      "scope": "source.oberon2",
+      "file-types": [
+        "Mod",
+        "mod"
+      ],
+      "injection-regex": "^oberon2$",
+      "class-name": "TreeSitterOberon2"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Oberon-2 tree-sitter Parser",
+    "authors": [
+      {
+        "name": "Fidel H Viegas"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/viegasfh/tree-sitter-oberon-2",
+      "funding": "https://github.com/viegasfh/tree-sitter-oberon-2/"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
